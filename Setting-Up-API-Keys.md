@@ -18,6 +18,9 @@ UNSPLASH_SECRET_KEY=
 UNSPLASH_REDIRECT_URI=
 UNSPLASH_CODE=
 
+PIXABAY_KEY=
+PEXELS_KEY=
+
 # OPTIONAL: If you want to save to Amazon S3, define your params here
 AWS_TALK_BUCKET_KEY=
 AWS_ACCESS_KEY_ID=
@@ -47,6 +50,14 @@ You can create this file by following the next steps:
 - Fill in `WIKIHOW_USERNAME` with your username, and `WIKIHOW_PASSWORD` with your password.
 
 
-#### Unsplash authentication: Getting your keys
+#### Unsplash authentication
 
-TODO(korymath)
+Go to [https://unsplash.com/developers](https://unsplash.com/developers) to request your Unsplash API key.
+
+#### Pexels authentication
+
+Go to [https://www.pexels.com/api/](https://www.pexels.com/api/) to request your Pexels API key.
+
+#### Pixabay authentication
+
+Go to [https://pixabay.com/api/docs/](https://pixabay.com/api/docs/) to request your Pixabay API key.
