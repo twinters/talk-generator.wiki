@@ -60,4 +60,4 @@ Go to [https://www.pexels.com/api/](https://www.pexels.com/api/) to request your
 
 #### Pixabay authentication
 
-Go to [https://pixabay.com/api/docs/](https://pixabay.com/api/docs/) to request your Pixabay API key.
+Go to [https://pixabay.com/api/docs/](https://pixabay.com/api/docs/) to request your [Pixabay API key](https://pixabay.com/api/docs/#api_key).
